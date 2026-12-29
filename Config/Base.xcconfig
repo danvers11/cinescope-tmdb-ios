@@ -1,0 +1,6 @@
+// Default empty credentials so the project compiles cleanly on first clone.
+// Copy Secrets.xcconfig.example to Secrets.xcconfig to supply your TMDB credentials.
+TMDB_API_KEY =
+TMDB_ACCESS_TOKEN =
+
+#include? "Secrets.xcconfig"
